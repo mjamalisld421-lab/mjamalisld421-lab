@@ -13,9 +13,6 @@
 
 <br/><br/>
 
-<a href="https://mjamalisld421-lab.github.io">
-  <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white&labelColor=6D28D9" />
-</a>
 <a href="https://www.linkedin.com/in/muhammad-jamal">
   <img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=4F46E5" />
 </a>
@@ -40,7 +37,7 @@
 
 I am **Muhammad Jamal**, a final-year **BS Software Engineering** student at **IQRA University, Islamabad**, focused on building software systems that combine **AI research, full-stack engineering, product thinking, and clean technical execution**.
 
-My core engineering direction sits at the intersection of **machine learning, web platforms, database systems, and real-time intelligent applications**. I have worked across **AI-powered sign language translation**, **Vision Transformer research**, **WordPress and e-commerce development**, **SQL-backed management systems**, **Flutter mobile interfaces**, and **telecom network systems**.
+My core engineering direction sits at the intersection of **machine learning, web platforms, database systems, and real-time intelligent applications**. I have worked across **AI-powered sign language translation**, **Vision Transformer research**, **WordPress development**, **SQL-backed management systems**, **Flutter mobile interfaces**, and **telecom network systems**.
 
 I care about shipping products that are not just technically functional, but **usable, scalable, documented, secure, and valuable to real users**. My strongest work is around converting raw technical problems into structured systems with clear architecture, measurable impact, and clean implementation.
 
@@ -77,19 +74,19 @@ I care about shipping products that are not just technically functional, but **u
 ### Frontend
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,html,css,js,flutter,figma,wordpress&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,flutter,figma,wordpress&theme=dark" />
 </p>
 
 ### Backend & Databases
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,python,mysql,firebase,sqlite&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,mysql,sqlite,firebase&theme=dark" />
 </p>
 
 ### Cloud, DevOps & Tooling
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,pycharm,idea,androidstudio,aws,gcp&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,pycharm,idea,androidstudio,gcp&theme=dark" />
 </p>
 
 ---
@@ -129,7 +126,7 @@ A final-year AI research project focused on translating **Pakistan Sign Language
 | Performance | Designed for zero-preprocessing mobile constraints and live video translation |
 | Security | Local stream handling with controlled encoded data transfer for remote inference |
 | Impact | Helps bridge communication gaps for PSL users through AI-powered translation |
-| Repository | [View Repository](https://github.com/mjamalisld421-lab/UniSignFormer) |
+| Repository | Preparing for public release |
 
 The system uses an **8×8 Patch Embedding layer** to improve fine-grained gesture discrimination and reduce collision between visually similar signs. It also introduces a **custom Background Penalty Loss** approach to reduce attention drift caused by noisy environments.
 
@@ -151,7 +148,7 @@ A structured relational database system designed to manage grant applications, a
 | Performance | Optimized with normalized schema and structured queries |
 | Security | Data integrity through relational constraints and controlled CRUD operations |
 | Impact | Improves traceability and organization of grant approval processes |
-| Repository | [View Repository](https://github.com/mjamalisld421-lab/GoGrant) |
+| Repository | Preparing for public release |
 
 The project focuses on database correctness, entity relationships, and reliable data operations. It demonstrates practical understanding of schema normalization, SQL querying, and structured backend data design for administrative systems.
 
@@ -171,7 +168,7 @@ A high-fidelity UI/UX design project for a professional service marketplace that
 | Performance | Designed for clean navigation and reduced user friction |
 | Security | User-flow planning for account and booking interactions |
 | Impact | Improves service discovery through structured interface design |
-| Repository | [View Repository](https://github.com/mjamalisld421-lab/SkillsSavy) |
+| Repository | Preparing for public release |
 
 The design emphasizes clarity, usability, and conversion-focused user journeys. It includes professional profiles, search and filter logic, onboarding flows, and booking interaction screens.
 
@@ -191,7 +188,7 @@ A responsive personal portfolio website built to present skills, projects, exper
 | Performance | Optimized for cross-device viewing |
 | Security | Standard CMS configuration and contact flow protection |
 | Impact | Strengthens professional visibility and recruiter accessibility |
-| Repository | [View Website](https://mjamalisld421-lab.github.io) |
+| Status | Offline / being updated |
 
 The portfolio was designed with a recruiter-friendly layout covering About, Projects, and Contact sections. It focuses on readability, simple navigation, and professional presentation.
 
@@ -211,7 +208,7 @@ A console-based retail management system built with Python to handle inventory o
 | Performance | Lightweight command-line execution |
 | Security | File-based persistence with controlled input handling |
 | Impact | Demonstrates practical system modeling and transaction logic |
-| Repository | [View Repository](https://github.com/mjamalisld421-lab/Supermarket-Management-System) |
+| Repository | Preparing for public release |
 
 The system applies object-oriented principles to structure products, billing, inventory updates, and transaction records. It demonstrates foundational backend logic and file-based persistence.
 
@@ -231,7 +228,7 @@ A Java Swing desktop calculator supporting scientific operations including trigo
 | Performance | Lightweight GUI-based calculation engine |
 | Security | Input validation for reliable calculation handling |
 | Impact | Strengthened GUI programming, team leadership, and Java fundamentals |
-| Repository | [View Repository](https://github.com/mjamalisld421-lab/Scientific-Calculator) |
+| Repository | Preparing for public release |
 
 The project was developed as a team-led academic software build and received strong instructor feedback for execution, functionality, and interface structure.
 
@@ -251,7 +248,7 @@ A cross-platform mobile chat interface developed with Flutter and Dart, featurin
 | Performance | Widget-based architecture with responsive UI components |
 | Security | Structured user interface flow for chat-based interaction |
 | Impact | Demonstrates mobile development fundamentals and product interface thinking |
-| Repository | [View Repository](https://github.com/mjamalisld421-lab/MyChat) |
+| Repository | Preparing for public release |
 
 The application focuses on clean mobile UI design, reusable Flutter components, and chat interaction flows suitable for early-stage messaging product prototypes.
 
@@ -271,7 +268,7 @@ A technical and content SEO project focused on improving search visibility, page
 | Performance | Technical audits, speed review, and ranking-focused optimization |
 | Security | Search Console monitoring and technical health checks |
 | Impact | Improved visibility, indexing quality, and organic search performance |
-| Repository | [View Repository](https://github.com/mjamalisld421-lab/SEO-Optimization) |
+| Repository | Preparing for public release |
 
 The project included keyword research, on-page SEO, technical analysis, link-building support, and performance tracking using professional SEO tooling.
 
@@ -378,56 +375,25 @@ Delivered one-on-one academic coaching for Mathematics, English, and Science stu
 
 ---
 
-## Certifications
-
-### AWS
-
-<p>
-  <img src="https://img.shields.io/badge/AWS-Cloud%20Foundations-111827?style=for-the-badge&logo=amazonaws&logoColor=white&labelColor=6D28D9" />
-  <img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner%20Track-111827?style=for-the-badge&logo=amazonaws&logoColor=white&labelColor=4F46E5" />
-</p>
-
-### Oracle
-
-<p>
-  <img src="https://img.shields.io/badge/Oracle-Database%20Foundations-111827?style=for-the-badge&logo=oracle&logoColor=white&labelColor=7C3AED" />
-  <img src="https://img.shields.io/badge/Oracle-SQL%20Learning%20Path-111827?style=for-the-badge&logo=oracle&logoColor=white&labelColor=312E81" />
-</p>
-
-### NPTEL
-
-<p>
-  <img src="https://img.shields.io/badge/NPTEL-Software%20Engineering-111827?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=6D28D9" />
-  <img src="https://img.shields.io/badge/NPTEL-Machine%20Learning-111827?style=for-the-badge&logo=academia&logoColor=white&labelColor=4F46E5" />
-</p>
-
-### Cisco
-
-<p>
-  <img src="https://img.shields.io/badge/Cisco-Networking%20Essentials-111827?style=for-the-badge&logo=cisco&logoColor=white&labelColor=7C3AED" />
-  <img src="https://img.shields.io/badge/Cisco-Packet%20Tracer-111827?style=for-the-badge&logo=cisco&logoColor=white&labelColor=312E81" />
-</p>
-
----
-
-## Coding Profiles
+## Learning & Certification Roadmap
 
 <div align="center">
 
-<a href="https://leetcode.com/mjamalisld421">
-  <img src="https://img.shields.io/badge/LeetCode-111827?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=6D28D9" />
-</a>
-<a href="https://www.geeksforgeeks.org/user/mjamalisld421">
-  <img src="https://img.shields.io/badge/GeeksforGeeks-111827?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=4F46E5" />
-</a>
-<a href="https://www.hackerrank.com/mjamalisld421">
-  <img src="https://img.shields.io/badge/HackerRank-111827?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=7C3AED" />
-</a>
-<a href="https://www.codechef.com/users/mjamalisld421">
-  <img src="https://img.shields.io/badge/CodeChef-111827?style=for-the-badge&logo=codechef&logoColor=white&labelColor=312E81" />
-</a>
+| Area | Current Direction |
+|---|---|
+| Cloud Engineering | Strengthening cloud fundamentals and deployment workflows |
+| Databases | Improving SQL design, normalization, and query optimization |
+| AI / ML | Deepening Vision Transformer and real-time computer vision knowledge |
+| Software Engineering | Building cleaner, more scalable, better-documented applications |
+| DevOps | Improving GitHub workflows, version control, and deployment readiness |
 
 </div>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Cloud%20Foundations-Learning-111827?style=for-the-badge&labelColor=6D28D9" />
+  <img src="https://img.shields.io/badge/AI%20Engineering-Learning-111827?style=for-the-badge&labelColor=4F46E5" />
+  <img src="https://img.shields.io/badge/Database%20Systems-Practicing-111827?style=for-the-badge&labelColor=7C3AED" />
+</p>
 
 ---
 
@@ -461,16 +427,6 @@ Delivered one-on-one academic coaching for Mathematics, English, and Science stu
 <div align="center">
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mjamalisld421-lab&bg_color=0D1117&color=C4B5FD&line=8B5CF6&point=A78BFA&area=true&hide_border=true&title_color=E5E7EB" />
-
-</div>
-
----
-
-## Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/mjamalisld421-lab/mjamalisld421-lab/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
 
 </div>
 
