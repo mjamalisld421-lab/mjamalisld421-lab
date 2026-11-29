@@ -1,461 +1,133 @@
-<div align="center">
+# Muhammad Jamal
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0F0529,35:312E81,65:6D28D9,100:8B5CF6&text=Muhammad%20Jamal&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20AI%2FML%20Researcher%20%E2%80%A2%20Full%20Stack%20Developer&descAlignY=55&descSize=18&animation=fadeIn" />
+### Software Engineer | Applied AI, Machine Learning & Data Science
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=900&lines=Building+AI-powered+software+systems;Engineering+full-stack+products+with+clean+architecture;Researching+Vision+Transformers+for+real-time+PSL+translation;Designing+scalable%2C+secure%2C+recruiter-ready+solutions" alt="Typing SVG" />
+Building intelligent software, researching complex data problems, and engineering reliable backend systems.
 
-<br/>
+[Portfolio](https://muhammad-jamal-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/muhammad-jamal-46aa47420/) · [Email](mailto:mjamalisld421@gmail.com)
 
-<img src="https://img.shields.io/badge/BS%20Software%20Engineering-IQRA%20University-6D28D9?style=flat-square&labelColor=111827" />
-<img src="https://img.shields.io/badge/CGPA-3.4%20%2F%204.0-7C3AED?style=flat-square&labelColor=111827" />
-<img src="https://img.shields.io/badge/Final%20Year-Software%20Engineering-8B5CF6?style=flat-square&labelColor=111827" />
-<img src="https://img.shields.io/badge/Location-Islamabad%2C%20Pakistan-4F46E5?style=flat-square&labelColor=111827" />
+## About Me
 
-<br/><br/>
+I am a Software Engineering graduate from Iqra University, Islamabad, with a CGPA of 3.5/4.0 and hands-on experience in applied artificial intelligence, machine learning, data science, computer vision, backend engineering, and full-stack development.
 
-<a href="https://www.linkedin.com/in/muhammad-jamal">
-  <img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=4F46E5" />
-</a>
-<a href="mailto:mjamalisld421@gmail.com">
-  <img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=white&labelColor=7C3AED" />
-</a>
-<a href="https://github.com/mjamalisld421-lab">
-  <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white&labelColor=312E81" />
-</a>
+I currently work as a Software Engineer Intern at ByteFinch Technologies, contributing to backend services, reporting platforms, developer tooling, full-stack applications, automated testing, and software maintenance.
 
-<br/><br/>
+My interests include:
 
-<img src="https://komarev.com/ghpvc/?username=mjamalisld421-lab&style=flat-square&color=8B5CF6&label=PROFILE+VIEWS" />
-<img src="https://img.shields.io/github/followers/mjamalisld421-lab?style=flat-square&color=7C3AED&labelColor=111827&label=FOLLOWERS" />
-<img src="https://img.shields.io/github/stars/mjamalisld421-lab?style=flat-square&color=6D28D9&labelColor=111827&label=TOTAL+STARS" />
+- Applied AI, machine learning, data science, and analytics
+- Computer vision, deep learning, and model optimization
+- Intelligent software products and human-in-the-loop systems
+- Backend architecture, distributed systems, and reliability
+- Developer tooling, automation, and cloud deployment
 
-</div>
+I enjoy working across the development lifecycle—from data acquisition and experimental research to system design, implementation, testing, optimization, and deployment.
 
----
+## Flagship Projects
 
-## About
+### 01. UniSigner
 
-I am **Muhammad Jamal**, a final-year **BS Software Engineering** student at **IQRA University, Islamabad**, focused on building software systems that combine **AI research, full-stack engineering, product thinking, and clean technical execution**.
+**Applied AI, Data Science & Computer Vision Research**
 
-My core engineering direction sits at the intersection of **machine learning, web platforms, database systems, and real-time intelligent applications**. I have worked across **AI-powered sign language translation**, **Vision Transformer research**, **WordPress development**, **SQL-backed management systems**, **Flutter mobile interfaces**, and **telecom network systems**.
+UniSigner is an end-to-end applied AI research project investigating Pakistan Sign Language recognition and Urdu output through custom dataset engineering, spatial-temporal deep learning, quantitative model evaluation, model optimization, and GPU-accelerated inference.
 
-I care about shipping products that are not just technically functional, but **usable, scalable, documented, secure, and valuable to real users**. My strongest work is around converting raw technical problems into structured systems with clear architecture, measurable impact, and clean implementation.
+I contributed as a Data Science and Applied AI Researcher and co-developer within a three-person research team.
 
-<div align="center">
+- Curated and analyzed a balanced corpus of 200 stored video samples across eight isolated recognition classes.
+- Conducted exploratory data analysis, dataset profiling, quality assessment, augmentation analysis, and stratified partitioning.
+- Investigated MediaPipe, LSTM, BiGRU, CNN-BiGRU, and Vision Transformer approaches.
+- Co-developed UniSignFormerV2, a spatial-temporal architecture with 114,190,857 recorded parameters.
+- Recorded 75% held-out file-level test accuracy and a 73.47% macro F1-score across 32 test files.
+- Investigated INT8 quantization, reducing exported model storage from 435.82 MB to 110.51 MB (74.64%).
+- Contributed to GPU-accelerated PyTorch inference integration with FastAPI, secure WebSockets, Cloudflare, and Flutter.
+- Contributed to research documentation and preparation of an IEEE-format manuscript.
 
-| Focus Area | Engineering Direction |
+**Technologies:** Python, PyTorch, NumPy, OpenCV, MediaPipe, Vision Transformers, CUDA, FastAPI, ExecuTorch, XNNPACK, Flutter, WebSockets, Cloudflare
+
+[Explore the complete research case study](https://muhammad-jamal-portfolio.vercel.app/projects/unisigner)
+
+> The evaluation represents an isolated eight-class, file-level research prototype—not unrestricted sentence translation or verified signer-independent recognition.
+
+### 02. DocuFlow AI
+
+**Intelligent Document Processing & Generative AI**
+
+An AI-powered financial document processing platform combining large language models, OCR, deterministic extraction, structured validation, and human-in-the-loop review.
+
+- Processes invoices, receipts, and purchase orders.
+- Integrates Llama 3.3 70B through Cloudflare Workers AI.
+- Provides browser-based OCR and PDF processing, schema validation, and financial consistency checks.
+- Supports evidence-backed review, approval workflows, audit logs, and CSV/JSON exports.
+- Includes 41 passing automated tests.
+- Recorded 94.20% deterministic field-extraction accuracy across 69 evaluated fields from 12 fictional documents.
+
+**Technologies:** React, TypeScript, Cloudflare Workers AI, Llama 3.3, D1, PDF.js, Tesseract.js, Zod
+
+[Live application](https://docuflow-ai.mjamalisld421.workers.dev/) · [Technical case study](https://muhammad-jamal-portfolio.vercel.app/projects/docuflow-ai)
+
+### 03. RelayForge
+
+**Distributed Job Processing & Reliable Webhook Delivery**
+
+A distributed backend platform for durable asynchronous job execution, reliable webhook delivery, and fault-tolerant background processing.
+
+- Atomic job claiming, concurrent workers, lease-based crash recovery, and execution fencing.
+- Automatic retries, exponential backoff, dead-letter handling, idempotency, and signed webhooks.
+- Multi-tenant isolation, scoped API keys, self-service onboarding, and database-enforced quotas.
+- Verified recovery from worker crashes and database outages.
+- Concurrent job claiming tested with 12 claimers.
+- Includes 36 passing Rust tests and eight applicable browser tests.
+
+**Technologies:** Rust, Axum, Tokio, SQLx, PostgreSQL, Next.js, TypeScript, Railway, Neon, Vercel
+
+[Live application](https://relayforge-dashboard.vercel.app/) · [Source code](https://github.com/mjamalisld421-lab/relayforge) · [Technical case study](https://muhammad-jamal-portfolio.vercel.app/projects/relayforge)
+
+## Developer Tools & Other Projects
+
+- [**Monorepo Dependency Boundary Checker**](https://github.com/mjamalisld421-lab/monorepo-boundary-checker) — TypeScript CLI that resolves workspace imports and TypeScript path aliases and enforces configurable architectural boundaries.
+- [**npm-shame**](https://github.com/mjamalisld421-lab/npm-shame) — Node.js CLI for dependency-size analysis, `node_modules` storage reporting, configurable thresholds, and safe workspace traversal.
+- [**Job Tracker**](https://github.com/mjamalisld421-lab/job-tracker-app) — Full-stack application for managing job applications with Next.js, TypeScript, PostgreSQL, Prisma, and Neon.
+- [**Student Management System**](https://github.com/mjamalisld421-lab/student-management-system-dotnet) — ASP.NET Core academic management system using C#, Entity Framework Core, and SQLite.
+- [**SkillsSavy**](https://github.com/mjamalisld421-lab/skills-savy-service-finder) — React and TypeScript service-finder platform.
+- [**ShopEase**](https://github.com/mjamalisld421-lab/shopease-ecommerce-store) — Responsive Next.js and TypeScript mini e-commerce application.
+- [**Professional Portfolio**](https://github.com/mjamalisld421-lab/muhammad-jamal-portfolio) — Project case studies, professional experience, and technical work.
+
+Additional projects and detailed case studies are available on my [professional portfolio](https://muhammad-jamal-portfolio.vercel.app/).
+
+## Technical Expertise
+
+| Area | Technologies and Practices |
 |---|---|
-| Software Engineering | Full-stack systems, databases, OOP, clean architecture, documentation |
-| AI / ML | Vision Transformers, computer vision, real-time inference, OpenCV pipelines |
-| Product Engineering | User-first workflows, responsive UI, performance, maintainability |
-| Research | Applied AI, sign language translation, model behavior, technical experimentation |
-| Telecom Systems | 2G / 3G / 4G LTE, EPC architecture, VoLTE, SMS flows, network documentation |
+| Programming | Python, TypeScript, JavaScript, Rust, C#, SQL, Dart, Java, C++ |
+| AI & Machine Learning | PyTorch, deep learning, Vision Transformers, temporal modeling, MediaPipe, OpenCV, NumPy, generative AI, LLM integration, OCR, model evaluation |
+| Data Science & Analytics | EDA, dataset engineering, data profiling, validation, preprocessing, descriptive statistics, class balancing, diagnostic analysis, visualization |
+| Backend & Distributed Systems | Node.js, NestJS, FastAPI, ASP.NET Core, Axum, Tokio, REST APIs, WebSockets, Redis, BullMQ, JWT, RBAC, background workers |
+| Frontend & Mobile | React, Next.js, TypeScript, Flutter, Tailwind CSS, Vite |
+| Data & Persistence | PostgreSQL, MySQL, SQLite, Prisma, SQLx, Entity Framework Core, Neon, Cloudflare D1 |
+| AI Infrastructure | CUDA, GPU inference, INT8 quantization, ExecuTorch, XNNPACK, Cloudflare Workers AI |
+| Testing & Deployment | Git, GitHub Actions, Docker, Playwright, automated and integration testing, Railway, Vercel, Netlify |
+| AI-Assisted Engineering | OpenAI Codex, ChatGPT, architecture design, implementation, debugging, testing, code review, technical documentation |
 
-</div>
+## Professional Experience
 
-### Open To
+**Software Engineer Intern · ByteFinch Technologies**
+August 2026 – Present
 
-- Graduate Software Engineering roles  
-- AI / ML engineering internships  
-- Full-stack web development opportunities  
-- Research-driven computer vision projects  
-- Open-source collaboration in applied AI and developer tools  
+Contributing to full-stack applications, backend services, developer tooling, automated testing, report-generation systems, and SAD Payroll maintenance.
 
----
+**Network & Telecom Systems Intern · Huawei Technologies**
+June 2025 – August 2025
 
-## Tech Stack
+Gained practical exposure to mobile network infrastructure, telecommunications architecture, LTE/EPC network flows, and technical documentation.
 
-### Languages
+## Education
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,c,javascript,dart,html,css,mysql&theme=dark" />
-</p>
+**BS Software Engineering · Iqra University, Islamabad**
+August 2022 – July 2026 · CGPA: 3.5/4.0
 
-### Frontend
+Final Year Research Project: UniSigner.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,flutter,figma,wordpress&theme=dark" />
-</p>
+## Connect
 
-### Backend & Databases
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,sqlite,firebase&theme=dark" />
-</p>
-
-### Cloud, DevOps & Tooling
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,pycharm,idea,androidstudio,gcp&theme=dark" />
-</p>
-
----
-
-## AI / ML Expertise
-
-<div align="center">
-
-| Domain | Proficiency | Details |
-|---|---:|---|
-| Computer Vision | Advanced | Real-time video pipelines, gesture recognition, OpenCV stream handling |
-| Vision Transformers | Advanced | ViT-based sign language translation, patch embeddings, attention control |
-| PyTorch | Intermediate+ | Model experimentation, inference workflows, tensor-based pipelines |
-| OpenCV | Advanced | Live camera feeds, custom overlays, image/video manipulation |
-| Data Augmentation | Intermediate+ | Gesture data variation, robustness improvement, training support |
-| Urdu Text Rendering | Intermediate+ | Custom Nastaleeq Urdu rendering over OpenCV streams |
-| Real-Time Inference | Intermediate+ | Local-to-cloud inference bridge using JavaScript and Base64 transport |
-| Research Documentation | Advanced | Sequence diagrams, model explanation, technical reporting |
-
-</div>
-
----
-
-## Featured Projects
-
-<details open>
-<summary><b>UniSignFormer — Real-Time PSL Translation via Vision Transformers</b></summary>
-
-<br/>
-
-A final-year AI research project focused on translating **Pakistan Sign Language** from real-time visual input using a **Vision Transformer architecture**. The project targets low-cost, practical accessibility by converting raw gesture video into Urdu text through a live inference pipeline.
-
-| Category | Details |
-|---|---|
-| Stack | PyTorch, OpenCV, Vision Transformers, Python, PIL, JavaScript, Google Colab |
-| Scale | Real-time camera stream with local-to-cloud inference execution |
-| Performance | Designed for zero-preprocessing mobile constraints and live video translation |
-| Security | Local stream handling with controlled encoded data transfer for remote inference |
-| Impact | Helps bridge communication gaps for PSL users through AI-powered translation |
-| Repository | Preparing for public release |
-
-The system uses an **8×8 Patch Embedding layer** to improve fine-grained gesture discrimination and reduce collision between visually similar signs. It also introduces a **custom Background Penalty Loss** approach to reduce attention drift caused by noisy environments.
-
-The live pipeline renders **Nastaleeq Urdu text directly over OpenCV video streams**, bypassing standard rendering limitations and making the output more culturally and linguistically appropriate for Urdu-speaking users.
-
-</details>
-
-<details>
-<summary><b>GoGrant — Grant Database Management System</b></summary>
-
-<br/>
-
-A structured relational database system designed to manage grant applications, approvals, funding records, and administrative workflows using normalized SQL schema design.
-
-| Category | Details |
-|---|---|
-| Stack | MySQL, SQL, Relational Database Design |
-| Scale | Multi-entity grant application and funding workflow |
-| Performance | Optimized with normalized schema and structured queries |
-| Security | Data integrity through relational constraints and controlled CRUD operations |
-| Impact | Improves traceability and organization of grant approval processes |
-| Repository | Preparing for public release |
-
-The project focuses on database correctness, entity relationships, and reliable data operations. It demonstrates practical understanding of schema normalization, SQL querying, and structured backend data design for administrative systems.
-
-</details>
-
-<details>
-<summary><b>SkillsSavy — Service Finder Platform UI</b></summary>
-
-<br/>
-
-A high-fidelity UI/UX design project for a professional service marketplace that connects users with service providers through registration, search, filtering, profile review, and booking flows.
-
-| Category | Details |
-|---|---|
-| Stack | Figma, UI/UX Design, Wireframing, Prototyping |
-| Scale | Desktop and mobile interface design |
-| Performance | Designed for clean navigation and reduced user friction |
-| Security | User-flow planning for account and booking interactions |
-| Impact | Improves service discovery through structured interface design |
-| Repository | Preparing for public release |
-
-The design emphasizes clarity, usability, and conversion-focused user journeys. It includes professional profiles, search and filter logic, onboarding flows, and booking interaction screens.
-
-</details>
-
-<details>
-<summary><b>Personal Portfolio Website</b></summary>
-
-<br/>
-
-A responsive personal portfolio website built to present skills, projects, experience, and contact information through a clean web presence.
-
-| Category | Details |
-|---|---|
-| Stack | WordPress, Elementor, Responsive Design |
-| Scale | Multi-section portfolio website |
-| Performance | Optimized for cross-device viewing |
-| Security | Standard CMS configuration and contact flow protection |
-| Impact | Strengthens professional visibility and recruiter accessibility |
-| Status | Offline / being updated |
-
-The portfolio was designed with a recruiter-friendly layout covering About, Projects, and Contact sections. It focuses on readability, simple navigation, and professional presentation.
-
-</details>
-
-<details>
-<summary><b>Supermarket Management System</b></summary>
-
-<br/>
-
-A console-based retail management system built with Python to handle inventory operations, billing workflows, and customer transactions using object-oriented programming.
-
-| Category | Details |
-|---|---|
-| Stack | Python, OOP, File I/O |
-| Scale | Retail inventory and billing workflow |
-| Performance | Lightweight command-line execution |
-| Security | File-based persistence with controlled input handling |
-| Impact | Demonstrates practical system modeling and transaction logic |
-| Repository | Preparing for public release |
-
-The system applies object-oriented principles to structure products, billing, inventory updates, and transaction records. It demonstrates foundational backend logic and file-based persistence.
-
-</details>
-
-<details>
-<summary><b>Scientific Calculator</b></summary>
-
-<br/>
-
-A Java Swing desktop calculator supporting scientific operations including trigonometric, logarithmic, exponential, and arithmetic functions.
-
-| Category | Details |
-|---|---|
-| Stack | Java, Java Swing, GUI Development |
-| Scale | Desktop utility application |
-| Performance | Lightweight GUI-based calculation engine |
-| Security | Input validation for reliable calculation handling |
-| Impact | Strengthened GUI programming, team leadership, and Java fundamentals |
-| Repository | Preparing for public release |
-
-The project was developed as a team-led academic software build and received strong instructor feedback for execution, functionality, and interface structure.
-
-</details>
-
-<details>
-<summary><b>MyChat — Mobile Chat Application</b></summary>
-
-<br/>
-
-A cross-platform mobile chat interface developed with Flutter and Dart, featuring user profiles, chat screens, and real-time messaging simulation.
-
-| Category | Details |
-|---|---|
-| Stack | Flutter, Dart, Mobile UI |
-| Scale | Cross-platform mobile application prototype |
-| Performance | Widget-based architecture with responsive UI components |
-| Security | Structured user interface flow for chat-based interaction |
-| Impact | Demonstrates mobile development fundamentals and product interface thinking |
-| Repository | Preparing for public release |
-
-The application focuses on clean mobile UI design, reusable Flutter components, and chat interaction flows suitable for early-stage messaging product prototypes.
-
-</details>
-
-<details>
-<summary><b>SEO Optimisation — Grant Website</b></summary>
-
-<br/>
-
-A technical and content SEO project focused on improving search visibility, page performance, keyword targeting, and organic traffic for a university grant platform.
-
-| Category | Details |
-|---|---|
-| Stack | Google Keyword Planner, GTmetrix, Screaming Frog, Google Search Console |
-| Scale | Website-level SEO improvement workflow |
-| Performance | Technical audits, speed review, and ranking-focused optimization |
-| Security | Search Console monitoring and technical health checks |
-| Impact | Improved visibility, indexing quality, and organic search performance |
-| Repository | Preparing for public release |
-
-The project included keyword research, on-page SEO, technical analysis, link-building support, and performance tracking using professional SEO tooling.
-
-</details>
-
----
-
-## Experience
-
-### Network & Telecom Systems Intern — Huawei Technologies Vendor Partner for Ufone  
-**2025 · Islamabad, Pakistan**
-
-Worked on telecom systems exposure involving live mobile network infrastructure, vendor service delivery, and technical documentation for mobile communication flows.
-
-**Scope of Work**
-
-- Studied end-to-end mobile network architecture from **2G GSM** to **3G UMTS** and **4G LTE / EPC**
-- Analyzed attach, authentication, session setup, VoLTE, and SMS delivery flows
-- Documented core network components including **eNodeB, MME, SGW, PGW, HSS, and PCRF**
-- Gained exposure to telecom service platforms, package management, and digital payment systems
-- Produced technical documentation and sequence diagrams for network knowledge deliverables
-
-<p>
-  <img src="https://img.shields.io/badge/4G%20LTE-312E81?style=flat-square" />
-  <img src="https://img.shields.io/badge/EPC%20Architecture-4F46E5?style=flat-square" />
-  <img src="https://img.shields.io/badge/VoLTE-6D28D9?style=flat-square" />
-  <img src="https://img.shields.io/badge/Technical%20Documentation-7C3AED?style=flat-square" />
-</p>
-
-### Content & Research Intern — Maven Logix  
-**Jun 2024 – Aug 2024 · Islamabad, Pakistan**
-
-Created research-driven digital content and multimedia assets for organizational campaigns while maintaining accuracy, publishing quality, and deadline discipline.
-
-**Scope of Work**
-
-- Produced research-backed articles and campaign content for target audiences
-- Edited and enhanced video content according to project requirements
-- Proofread and revised published material for quality and accuracy
-- Managed multiple written and multimedia tasks under tight deadlines
-
-<p>
-  <img src="https://img.shields.io/badge/Research-312E81?style=flat-square" />
-  <img src="https://img.shields.io/badge/Content%20Strategy-4F46E5?style=flat-square" />
-  <img src="https://img.shields.io/badge/Video%20Editing-6D28D9?style=flat-square" />
-  <img src="https://img.shields.io/badge/Quality%20Control-7C3AED?style=flat-square" />
-</p>
-
-### Teacher's Assistant — IQRA University  
-**Apr 2023 – Jun 2024 · Islamabad, Pakistan**
-
-Supported academic delivery for multiple university courses through student assistance, assignment grading, lab support, and review sessions.
-
-**Scope of Work**
-
-- Assisted **50–55 students per class** during lectures, labs, and tutorials
-- Graded assignments and delivered constructive feedback
-- Conducted exam-preparation review sessions
-- Maintained attendance records and supported academic coordination
-- Improved student satisfaction through feedback-driven engagement
-
-<p>
-  <img src="https://img.shields.io/badge/Teaching%20Support-312E81?style=flat-square" />
-  <img src="https://img.shields.io/badge/Academic%20Mentoring-4F46E5?style=flat-square" />
-  <img src="https://img.shields.io/badge/Communication-6D28D9?style=flat-square" />
-  <img src="https://img.shields.io/badge/Leadership-7C3AED?style=flat-square" />
-</p>
-
-### Private Home Tutor — Self-Employed  
-**Mar 2024 – May 2024 · Islamabad, Pakistan**
-
-Delivered one-on-one academic coaching for Mathematics, English, and Science students through personalized lesson planning and progress tracking.
-
-**Scope of Work**
-
-- Taught 9th to 11th grade students in core academic subjects
-- Created personalized lesson plans based on student needs
-- Tracked progress through assessments and parent communication
-- Strengthened communication, planning, and instructional skills
-
-<p>
-  <img src="https://img.shields.io/badge/Tutoring-312E81?style=flat-square" />
-  <img src="https://img.shields.io/badge/Lesson%20Planning-4F46E5?style=flat-square" />
-  <img src="https://img.shields.io/badge/Student%20Progress-6D28D9?style=flat-square" />
-</p>
-
----
-
-## Achievements
-
-<div align="center">
-
-| Recognition | Details |
-|---|---|
-| Final-Year AI Research Project | Building UniSignFormer for real-time Pakistan Sign Language translation |
-| Academic Performance | Maintaining **3.4 / 4.0 CGPA** in BS Software Engineering |
-| Teaching Assistantship | Served as active TA for **14+ months** across university-level courses |
-| Telecom Exposure | Worked with Huawei vendor operations for Ufone mobile network systems |
-| Technical Documentation | Created sequence diagrams and network flow documentation for 2G, 3G, 4G, LTE, VoLTE, and SMS |
-| Product Design | Designed service marketplace interfaces using Figma for desktop and mobile |
-| Full-Stack Foundation | Built projects across Python, Java, SQL, WordPress, Flutter, and AI pipelines |
-
-</div>
-
----
-
-## Learning & Certification Roadmap
-
-<div align="center">
-
-| Area | Current Direction |
-|---|---|
-| Cloud Engineering | Strengthening cloud fundamentals and deployment workflows |
-| Databases | Improving SQL design, normalization, and query optimization |
-| AI / ML | Deepening Vision Transformer and real-time computer vision knowledge |
-| Software Engineering | Building cleaner, more scalable, better-documented applications |
-| DevOps | Improving GitHub workflows, version control, and deployment readiness |
-
-</div>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Cloud%20Foundations-Learning-111827?style=for-the-badge&labelColor=6D28D9" />
-  <img src="https://img.shields.io/badge/AI%20Engineering-Learning-111827?style=for-the-badge&labelColor=4F46E5" />
-  <img src="https://img.shields.io/badge/Database%20Systems-Practicing-111827?style=for-the-badge&labelColor=7C3AED" />
-</p>
-
----
-
-## GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mjamalisld421-lab&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=E5E7EB&ring_color=7C3AED" />
-<img width="49%" src="https://streak-stats.demolab.com?user=mjamalisld421-lab&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=C4B5FD&sideLabels=E5E7EB&dates=9CA3AF" />
-
-<br/><br/>
-
-<img width="54%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mjamalisld421-lab&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E5E7EB&langs_count=10" />
-
-</div>
-
----
-
-## GitHub Trophies
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=mjamalisld421-lab&theme=discord&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=7" />
-
-</div>
-
----
-
-## Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mjamalisld421-lab&bg_color=0D1117&color=C4B5FD&line=8B5CF6&point=A78BFA&area=true&hide_border=true&title_color=E5E7EB" />
-
-</div>
-
----
-
-## Current Focus
-
-```yaml
-Learning:
-  - Advanced software architecture
-  - Machine learning model optimization
-  - Cloud-native engineering fundamentals
-  - Scalable backend systems
-
-Building:
-  - UniSignFormer real-time PSL translation system
-  - Full-stack portfolio-grade software projects
-  - Database-backed management systems
-  - AI research documentation and inference pipelines
-
-Exploring:
-  - Vision Transformers for accessibility technology
-  - Real-time computer vision deployment
-  - Product engineering workflows
-  - Open-source AI tooling
-
-Open To:
-  - Software Engineering roles
-  - AI / ML internships
-  - Full-stack development projects
-  - Research collaboration
-  - Open-source contributions
+- [Professional portfolio](https://muhammad-jamal-portfolio.vercel.app/)
+- [LinkedIn](https://www.linkedin.com/in/muhammad-jamal-46aa47420/)
+- [Email](mailto:mjamalisld421@gmail.com)
